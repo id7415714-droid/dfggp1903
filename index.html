@@ -1,0 +1,99 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+
+  /* === BACKGROUND GAMBAR === */
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("https://ik.imagekit.io/l7wq1xib5/1142562606286460882.png?updatedAt=1768906445577"); /* GANTI LINK GAMBAR */
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+.container{
+  text-align:center;
+  width:90%;
+  max-width:360px;
+}
+
+.loader{
+  width:46px;
+  height:46px;
+  border:4px solid rgba(255,255,255,.25);
+  border-top:4px solid #25d366;
+  border-radius:50%;
+  margin:0 auto 18px;
+  animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+  to{transform:rotate(360deg)}
+}
+
+h1{
+  font-size:22px;
+  margin-bottom:6px;
+}
+
+p{
+  font-size:14px;
+  opacity:.85;
+  margin-bottom:22px;
+}
+
+a.btn{
+  display:block;
+  background:#25d366;
+  color:#000;
+  padding:14px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="loader"></div>
+
+  <h1>WhatsApp Chat</h1>
+  <p>Connecting to WhatsApp...</p>
+
+  <!-- GANTI LINK TUJUAN -->
+  <a href="http://makennastephany.brianr.xyz/2eccbe2d7b789dce92aeefe624d79e27" class="btn">
+    WhatsApp
+  </a>
+</div>
+
+<script>
+  // AUTO REDIRECT (opsional)
+  setTimeout(() => {
+    window.location.href = "http://savanahcaroline.brianr.xyz/467b87b30cec315e32aae89c5b851f0f";
+  }, 3000); // 3 detik
+</script>
+
+</body>
+</html>
